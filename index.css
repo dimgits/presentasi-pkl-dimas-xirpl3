@@ -2347,24 +2347,6 @@ html.project-lightbox-open {
   white-space: nowrap;
 }
 
-.thank-you-photo-placeholder {
-  display: grid;
-  width: min(480px, 85vw);
-  aspect-ratio: 4 / 3;
-  margin: 0;
-  place-items: center;
-  border: 1px dashed rgba(255, 255, 255, 0.35);
-  border-radius: 20px;
-  color: #c4c6cc;
-  background: rgba(255, 255, 255, 0.04);
-}
-
-.thank-you-photo-placeholder figcaption {
-  font-size: 0.85rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
 .thank-you-date {
   margin: -12px 0 0;
   color: #c4c6cc;
@@ -2493,10 +2475,6 @@ html.project-lightbox-open {
 
   .thank-you-title {
     font-size: clamp(0.78rem, 4.8vw, 1rem);
-  }
-
-  .thank-you-photo-placeholder {
-    width: min(100%, 420px);
   }
 
   .chapter-slide {
